@@ -1,0 +1,6 @@
+{
+  "name": "Architectural Plan to 3D Exterior Generator",
+  "description": "Interprets architectural plans and blueprints into interactive 3D procedural models (up to 5 stories) with modern architectural styling and AI exterior renders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
